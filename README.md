@@ -2,6 +2,11 @@
 
 *Not Actually Classified - But Shh... Don't Tell Anyone!*
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python Version](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+[![GitHub release](https://img.shields.io/github/release/CodingChickenWithACrown/CIA-Intel-Security.svg)](https://github.com/CodingChickenWithACrown/CIA-Intel-Security/releases)
+
+
 ## Overview
 A hilarious joke generator that pretends to be a super serious intelligence tool. This application generates "your mama" jokes while maintaining a completely straight face.
 
